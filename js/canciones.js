@@ -144,7 +144,7 @@ switch (numero) {
 				que vengas a ÉL.<br/><br/>
 				¿Quién está dispuesto a servir?<br/>
 				¿Quién dirá Señor heme aquí?<br/>
-				¿Quién de entre nosotros llevará las buenas nuevas?<br/>
+				¿Quién de entre vosotros llevará las buenas nuevas?<br/>
 				hermosos son los pues de los que anuncian paz.`;
 				break;
 		case 6:
@@ -275,7 +275,7 @@ switch (numero) {
 				Cómo buen soldado de Cristo Jesús sigue firme y adelante <br/>
 				con la ayuda de Él, con la ayuda de Dios, caminando con nuestro Dios<br/> 
 				con la ayuda de Dios`;
-				break;			
+				break;	
 		default:
 				html+=`Letra de la Canción 5`;
 				break;
