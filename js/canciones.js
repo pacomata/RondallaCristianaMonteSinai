@@ -139,7 +139,7 @@ switch (numero) {
 				¿Y cómo oirán si no hay quien les predicare?<br/>
 				Hermosos son los pies de los que anuncian paz.<br/><br/>
 				¿Quién dirá?<br/>
-				El reino de los cielos se ha acerado,<br/>
+				El reino de los cielos se ha acercado,<br/>
 				si Dios no ha regresado es porque está esperando<br/>
 				que vengas a ÉL.<br/><br/>
 				¿Quién está dispuesto a servir?<br/>
