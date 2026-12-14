@@ -10,6 +10,8 @@ const enlace09= document.getElementById('box9');
 const enlace010= document.getElementById('box10');
 const enlace011= document.getElementById('box11');
 const enlace012= document.getElementById('box12');
+const enlace013= document.getElementById('box13');
+const enlace014= document.getElementById('box14')
 const box_music=document.getElementById('box_music');
 const title_music=document.getElementById('title_music');
 
@@ -60,6 +62,14 @@ enlace011.addEventListener('click', function(){
 enlace012.addEventListener('click', function(){
     cambiarCancion(12);
     cambiarTituloDeCancion("Pelea la buena batalla");
+})
+enlace013.addEventListener('click', function(){
+    cambiarCancion(13);
+    cambiarTituloDeCancion("Es momento");
+})
+enlace014.addEventListener('click', function(){
+	cambiarCancion(14);
+	cambiarTituloDeCancion("Gran varón");
 })
 // ===========	 Declarar funciones 	=======================
 // ===========	 Función para cambiar el titulo 	=======================
@@ -144,7 +154,7 @@ switch (numero) {
 				que vengas a ÉL.<br/><br/>
 				¿Quién está dispuesto a servir?<br/>
 				¿Quién dirá Señor heme aquí?<br/>
-				¿Quién de entre vosotros llevará las buenas nuevas?<br/>
+				¿Quién de entre nosotros llevará las buenas nuevas?<br/>
 				hermosos son los pues de los que anuncian paz.`;
 				break;
 		case 6:
@@ -276,6 +286,48 @@ switch (numero) {
 				con la ayuda de Él, con la ayuda de Dios, caminando con nuestro Dios<br/> 
 				con la ayuda de Dios`;
 				break;	
+				
+		case 13:
+				html+=`Es momento de dejar todo atrás<br/>
+				Emprender la nueva vida, con Jesús caminar<br/>
+				Esforzado y valiente, ÉL Señor conmigo está<br/>
+				Jamás me desamparará<br/>
+				Es momento de negarse a si mismo<br/>
+				Si el afán de esta vida te envolvió en su pecar<br/>
+				Es momento de luchar<br/> 
+				El Señor contigo está<br/>
+				Jamás te desamparará<br/><br/>
+				Ya es tiempo de quitar (lo que no agrada a Dios)<br/>
+				Es momento de comenzar (una vida en santidad con Jesús)<br/>
+				Esfuerzate y se valiente, Él Señor contigo está<br/>
+				Jamás te desamparará<br/><br/>
+				Nunca pienses renunciar decide caminar (con Cristo)<br/>
+				Meditando en su palabra, practicando su ley<br/>
+				Deleitate en Jehova y todo estará bien<br/>
+				Jamás te desamparará`;
+		        break;
+		case 14:
+				html+=`Conozco a un gran varón<br/>
+				con una visión para Dios<br/>
+				yendo a ese lugar<br/>
+				donde no llega la verdad<br/>
+				trabajando duro y con gran valor<br/>
+				levantó un lugar para Dios<br/>
+				como Nehemías con oración<br/>
+				edificó con fe y con amor<br/><br/>
+				Gracias te doy Señor por ese gran varón<br/>
+				por su vida, su entrega y corazón<br/>
+				por sembrar la palabra con gran dedicación<br/>
+				Dios bendiga siempre a mi pastor<br/><br/>
+				Ese gran varón<br/>
+				con su familia caminó<br/>
+				recorriendo ese lugar<br/>
+				cada rincón y un poco más<br/>
+				trabajando duro y con gran amor<br/>
+				ganando almas para el Señor<br/>
+				hoy una iglesia firme quedó<br/>
+				cumpliendo con su gran misión`;
+				break;
 		default:
 				html+=`Letra de la Canción 5`;
 				break;
